@@ -1,0 +1,11 @@
+<resources>
+    <string name="tip_amount">Calculated Tip Amount </string>
+    <string name="bill_amount">Bill Amount </string>
+    <string name="enter_tip_range">Tip Percentage</string>
+    <string name="actual_bill">Actual Bill Amount </string>
+    <string name="total_amount">Total Amount To Be Paid</string>
+    <string name="total_rounded_bill">Total Rounded Bill Amount</string>
+    <string name="rounded_bill">Round Up The Bill ? </string>
+    <string name="app_name">Tip Calculator</string>
+
+</resources>
